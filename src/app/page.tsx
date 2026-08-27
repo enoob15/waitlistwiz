@@ -40,7 +40,8 @@ export default function Home() {
       const data = await res.json();
 
       if (res.ok) {
-        setCreated(true);
+        const params = new URLSearchParams({ slug: data.slug || slug, title: title || "" });
+        window.location.href = `/success?${params.toString()}`;
       } else {
         setError(data.error || "Failed to create waitlist");
       }
