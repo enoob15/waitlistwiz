@@ -58,10 +58,10 @@ export default function Home() {
       <div style={{ padding: "4rem 1.5rem", textAlign: "center", maxWidth: 900, margin: "0 auto" }}>
         <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>⚡</div>
         <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 3.5rem)", fontWeight: 900, letterSpacing: "-2px", marginBottom: "1rem" }}>
-          Waitlist<span style={{ color: "#667eea" }}>Wiz</span>
+          Turn your waitlist into your growth engine
         </h1>
         <p style={{ fontSize: "1.3rem", opacity: 0.7, maxWidth: 600, margin: "0 auto 0.5rem" }}>
-          Launch a viral waitlist in 60 seconds. Built-in referral tracking. Real-time leaderboard.
+          Every signup gets a unique referral link and climbs the leaderboard. Your users race to bring friends, and your waitlist grows on its own.
         </p>
         <p style={{ fontSize: "1rem", opacity: 0.5, marginBottom: "2.5rem" }}>
           Free forever for your first waitlist — no credit card required.
@@ -70,7 +70,7 @@ export default function Home() {
         {/* CTA buttons */}
         <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
           <a href="/w/demo" style={{ padding: "1rem 2rem", borderRadius: 16, background: "#667eea", color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: "1.05rem" }}>
-            See Live Demo →
+            Build your waitlist free
           </a>
           <a href="#create" style={{ padding: "1rem 2rem", borderRadius: 16, background: "rgba(255,255,255,0.1)", color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: "1.05rem" }}>
             Create Your Own
